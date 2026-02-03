@@ -1,14 +1,20 @@
 package com.giulliana.CineReview.modelo;
 import jakarta.persistence.Entity;
+import jakarta.persistence.Id;
+
 
 @Entity
 public class Filme {
 	
-	Long idAPI;
-	String titulo;
-	int ano;
-	String plot;
-	String poster;
+	@Id
+	private Long idAPI;
+	
+	private String titulo;
+	private int ano;
+	private String plot;
+	private String poster;
+	
+	
 	
 	
 	//Getters and Setters
